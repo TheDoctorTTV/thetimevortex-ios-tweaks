@@ -1,0 +1,25 @@
+Architectures: iphoneos-arm64
+Codename: ios
+Components: main
+Date: Sun, 20 Dec 2026 22:44:45 +0000
+Description: Rootless tweaks by TheDoctorTTV
+Label: TheTimeVortex iOS Tweaks
+Origin: TheTimeVortex
+Suite: stable
+Version: 1.0
+MD5Sum:
+ 13452fefe445e1c4767d74b9c7e366ad              590 Packages
+ ffcffc752eafd3629571239da6068fb1              460 Packages.bz2
+ 0d0cf12fd373fbc30dd4411cfa554cc9              424 Packages.gz
+SHA1:
+ e8d7686964203ac5de5bfc3f4ef70636ed0470ff              590 Packages
+ 2bf6777b9042ad9ad9d4ffc3358ea90263772735              460 Packages.bz2
+ 1d4302c83db3f40c5a7891741dcc29a74021575e              424 Packages.gz
+SHA256:
+ 4722a9aa61a20fafd068946bfcdcec0925fa1c79541f838f24587dbaf6b44201              590 Packages
+ f004f2ea1134bbe5bb71fa286b174bde08f4c3241d00fd792f44331930a53403              460 Packages.bz2
+ d9cc40e97e866a0972eb49e47a2910f2a09c0be7802841f184cfcc6798288a08              424 Packages.gz
+SHA512:
+ 07db3bd9169ce1eff5ebd63d112a81a36afa58773525552d50fc14487ee78931e24a6e1d4c38e547a6d8f922985abdf36e683c1935b34cf22c191631e7404ac9              590 Packages
+ d301808b1cdf38b403cb4bbec57738e6c5a72232fdf9e9662c31ba8814777d8061f88ffabc3b9ce6bc24b838ea0321b8b3b83752ba3ef9b1c17514df8eb55131              460 Packages.bz2
+ 3c3c567c5509dfc0508ebbcc46e706a80ab19bbba2828a0ab321743fcc0868551c4a40ead8d1fa4408bec8c7a6264360d7aba53bbb8810ceba3d318920375077              424 Packages.gz

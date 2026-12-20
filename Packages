@@ -1,0 +1,16 @@
+Package: com.thedoctorttv.versionspoof
+Version: 0.2.2
+Architecture: iphoneos-arm64
+Maintainer: TheDoctorTTV
+Installed-Size: 184
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.thedoctorttv.versionspoof_0.2.2_iphoneos-arm64.deb
+Size: 7154
+MD5sum: 01147c69b73f12231848e443d3c356a7
+SHA1: dea5378f6ab96bc19cef5651dc862ef1183f4ae2
+SHA256: 87b64a0a1094c363088e07c463582b3a784f6bda16823e4364523df5865151a6
+Section: Tweaks
+Description: Lets installd and the App Store accept apps that require a newer iOS. Configure in Settings.
+Author: TheDoctorTTV
+Name: VersionSpoof
+
