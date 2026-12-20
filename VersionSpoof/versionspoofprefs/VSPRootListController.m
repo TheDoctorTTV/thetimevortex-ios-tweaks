@@ -13,7 +13,7 @@ static NSString *const kPrefsPath = @"/var/jb/var/mobile/Library/Preferences/com
 
 - (NSArray *)specifiers {
     if (!_specifiers) {
-        NSArray *loaded = [self loadSpecifiersFromPlistName:@"Root" target:self];
+        NSMutableArray *loaded = [self loadSpecifiersFromPlistName:@"Root" target:self];
         // Set the field's starting state before any cells exist (no reload needed yet).
         for (PSSpecifier *spec in loaded) {
             if ([spec.identifier isEqualToString:@"versionField"]) {
