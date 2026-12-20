@@ -1,0 +1,9 @@
+Package: com.thedoctorttv.versionspoof
+Name: VersionSpoof
+Version: 0.2.2
+Architecture: iphoneos-arm64
+Description: Lets installd and the App Store accept apps that require a newer iOS. Configure in Settings.
+Maintainer: TheDoctorTTV
+Author: TheDoctorTTV
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
