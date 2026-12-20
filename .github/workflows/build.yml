@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # ubuntu-latest (26.04) renamed libxml2, which breaks the Theos installer
     env:
       THEOS: /home/runner/theos   # outside the checkout so it's never mistaken for a tweak
     steps:
